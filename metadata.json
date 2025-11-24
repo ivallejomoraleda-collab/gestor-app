@@ -1,0 +1,7 @@
+{
+  "name": "Gestor",
+  "description": "Control de gastos rápido para Maestros de a Pie y Petit Lab con entrada de voz inteligente.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
